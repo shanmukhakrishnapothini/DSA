@@ -53,10 +53,10 @@
 
 # pair cubic count
 # ex 1**3+2**3=9 ->true return 2 
-# n=9
-# count=0
-# for i in range(1,n+1):
-#     for j in range(n+1):
-#         if i**3 + j**3==n:
-#             count+=1
-# print(count)
+n=9
+count=0
+for i in range(1,n+1):
+    for j in range(n+1):
+        if i**3 + j**3==n:
+            count+=1
+print(count)
